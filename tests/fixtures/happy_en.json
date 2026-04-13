@@ -1,0 +1,14 @@
+{
+  "amount": 45.0,
+  "type": "expense",
+  "description": "Lunch at Chipotle",
+  "merchant": "Chipotle",
+  "transacted_at": "today",
+  "suggested_category": "food_dining",
+  "suggested_tags": ["chipotle", "lunch"],
+  "raw_confidence": 0.95,
+  "notes": null,
+  "inferred_payable_type": null,
+  "inferred_payable_id": null,
+  "inferred_payable_confidence": 0.0
+}

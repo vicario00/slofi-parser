@@ -1,0 +1,14 @@
+{
+  "amount": null,
+  "type": "expense",
+  "description": "Compra desconocida",
+  "merchant": null,
+  "transacted_at": null,
+  "suggested_category": "others",
+  "suggested_tags": [],
+  "raw_confidence": 0.4,
+  "notes": null,
+  "inferred_payable_type": null,
+  "inferred_payable_id": null,
+  "inferred_payable_confidence": 0.0
+}

@@ -1,0 +1,14 @@
+{
+  "amount": 100.0,
+  "type": null,
+  "description": "Transacción",
+  "merchant": null,
+  "transacted_at": null,
+  "suggested_category": "others",
+  "suggested_tags": [],
+  "raw_confidence": 0.5,
+  "notes": null,
+  "inferred_payable_type": null,
+  "inferred_payable_id": null,
+  "inferred_payable_confidence": 0.0
+}
