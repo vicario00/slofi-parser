@@ -98,10 +98,15 @@ class PromptBuilder:
 
         context: ParseContext | None
         """
-        if context is None:
-            return f'Transaction: "{text}"\n\nReturn JSON only.'
-
         import json as _json
+        from datetime import timedelta
+
+        today_str = self._today.isoformat()
+        yesterday_str = (self._today - timedelta(days=1)).isoformat()
+        date_hint = f"Today is {today_str}. Yesterday was {yesterday_str}.\n\n"
+
+        if context is None or (not context.accounts and not context.credit_cards):
+            return f'{date_hint}Transaction: "{text}"\n\nReturn JSON only.'
 
         accounts_data = [{"id": a.id, "name": a.name} for a in context.accounts]
         cards_data = [{"id": c.id, "name": c.name} for c in context.credit_cards]
@@ -110,6 +115,7 @@ class PromptBuilder:
         cards_str = _json.dumps(cards_data, ensure_ascii=False)
 
         return (
+            f"{date_hint}"
             f'Transaction: "{text}"\n\n'
             f"Available accounts: {accounts_str}\n"
             f"Available credit cards: {cards_str}\n\n"
